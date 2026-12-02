@@ -1,0 +1,5 @@
+Model,MAE_kW,RMSE_kW,R2,Evaluation_samples,Train_test_method
+Linear Regression,1320.181735579438,2138.433592871849,0.9038990558838437,1279,Chronological 80/20 split per plant
+Ridge Regression,1327.9021737701,2137.61642698932,0.9039724885202782,1279,Chronological 80/20 split per plant
+Decision Tree,1289.0129499872785,2508.3898106413517,0.8677711643197065,1279,Chronological 80/20 split per plant
+Random Forest,1051.4803885931406,2115.537412068292,0.9059459420426068,1279,Chronological 80/20 split per plant
